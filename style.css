@@ -84,3 +84,4 @@ nav.open{display:flex}
 .foot{grid-template-columns:1fr}.body{padding:20px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;translate:0 0;transition:none}}
+.lang{margin-left:auto;margin-right:6px;border:1px solid var(--a);border-radius:99px;padding:6px 14px;font-weight:700;font-size:.85rem}.lang:hover{background:var(--a)}nav{margin-left:auto}.lang{order:2;margin-left:22px}@media(max-width:780px){nav{margin:0}.lang{order:0;margin-left:auto}}
